@@ -1,0 +1,164 @@
+# =============================================================================
+# Environment & secrets
+# =============================================================================
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.p12
+*.jks
+secrets/
+credentials.json
+service-account*.json
+
+# =============================================================================
+# OS & filesystem
+# =============================================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# =============================================================================
+# IDEs & editors
+# =============================================================================
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+*.code-workspace
+.project
+.classpath
+.settings/
+.factorypath
+.springBeans
+.sts4-cache
+.apt_generated
+*.sublime-project
+*.sublime-workspace
+
+# =============================================================================
+# Java / Maven / Gradle (Spring Boot backend)
+# =============================================================================
+target/
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.jar
+build/
+out/
+*.class
+*.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+!**/src/main/**/build/
+!**/src/test/**/build/
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+
+# =============================================================================
+# Spring Boot
+# =============================================================================
+HELP.md
+*.log
+logs/
+spring-boot-devtools.properties
+
+# =============================================================================
+# Node / frontend (if added later)
+# =============================================================================
+node_modules/
+dist/
+build/
+.next/
+.nuxt/
+.output/
+.cache/
+.parcel-cache/
+.turbo/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.pnpm-store/
+coverage/
+.nyc_output/
+.eslintcache
+.stylelintcache
+*.local
+
+# =============================================================================
+# Python (scripts, ML helpers, etc.)
+# =============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# =============================================================================
+# Databases & local data
+# =============================================================================
+*.db
+*.sqlite
+*.sqlite3
+*.h2.db
+data/
+postgres-data/
+mysql-data/
+redis-data/
+docker-compose.yml 
+
+# =============================================================================
+# Docker
+# =============================================================================
+.docker/
+
+# =============================================================================
+# Test & coverage reports
+# =============================================================================
+test-results/
+test-output/
+surefire-reports/
+failsafe-reports/
+jacoco.exec
+*.lcov
+htmlcov/
+.coverage
+.coverage.*
+
+# =============================================================================
+# Misc build & temp
+# =============================================================================
+*.swp
+*.swo
+*~
+.tmp/
+temp/
+tmp/
+*.bak
+*.orig
+*.rej
