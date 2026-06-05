@@ -1,0 +1,6 @@
+@for (set of sets(); track set.id) {
+    <a [routerLink]="['/sets', set.id]" class="set-card">
+        <h2>{{ set.title }}</h2>
+        <p>{{ set.description }}</p>
+    </a>
+}
